@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal - SHINHS Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .terminal-container {
+            background-color: #1e1e1e;
+            color: #00ff00;
+            padding: 30px;
+            border-radius: 8px;
+            font-family: 'Courier New', Courier, monospace;
+            min-height: 400px;
+        }
+        .log-entry { margin-bottom: 20px; border-bottom: 1px dashed #333; padding-bottom: 15px;}
+        .prompt { color: #aaa; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html"><img src="로고.png" alt="SHINHS Logo"></a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="project.html">Project</a></li>
+                <li><a href="award.html">Award</a></li>
+                <li><a href="terminal.html">Terminal</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="section-title">Terminal Log</h2>
+            <div class="terminal-container">
+                <div class="log-entry">
+                    <span class="prompt">user@shinhs:~$</span> cat recent_thoughts.txt<br>
+                    <br>
+                    [2026-04-30] 자율주행과 로봇 제어 시스템에 대한 깊은 연구가 필요하다. 하드웨어의 한계를 소프트웨어 최적화로 극복하는 방안을 모색 중. 신호 처리 알고리즘의 정밀도를 높이는 작업 진행 예정.
+                </div>
+                <div class="log-entry">
+                    <span class="prompt">user@shinhs:~$</span> git commit -m "Updated PID control algorithm"<br>
+                    <br>
+                    1 file changed, 15 insertions(+), 3 deletions(-)
+                </div>
+                <span class="prompt">user@shinhs:~$</span> <span class="blink">_</span>
+            </div>
+        </section>
+    </main>
+    <footer><p>&copy; 2026 Shin Hee-seong. All rights reserved.</p></footer>
+    <script src="script.js"></script>
+    <style>
+        @keyframes blink { 0% {opacity: 0;} 50% {opacity: 1;} 100% {opacity: 0;} }
+        .blink { animation: blink 1s infinite; }
+    </style>
+</body>
+</html>

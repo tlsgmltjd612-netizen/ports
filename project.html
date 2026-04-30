@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - SHINHS Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-item {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 80px;
+            align-items: flex-start;
+        }
+        .project-image { flex: 1; }
+        .project-image img { width: 100%; border-radius: 12px; border: 1px solid #eee; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .project-details { flex: 1.2; }
+        .project-details h3 { font-size: 1.8rem; margin-bottom: 15px; color: var(--primary-color); }
+        .tech-stack { margin: 15px 0; }
+        .tech-tag { background-color: var(--primary-color); color: var(--accent-color); padding: 5px 12px; border-radius: 4px; font-size: 0.85rem; font-weight: 600; margin-right: 8px; }
+        .project-details ul { padding-left: 20px; color: var(--text-light); }
+        .project-details ul li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html" class="shs-logo">SHS<span>.</span></a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="project.html">Project</a></li>
+                <li><a href="award.html">Award</a></li>
+                <li><a href="terminal.html">Terminal</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="section-title">Technical Projects</h2>
+            
+            <!-- 프로젝트 1: 라인트레이서 -->
+            <div class="project-item">
+                <div class="project-image">
+                    <img src="images/프로젝트1.png" alt="고속 라인트레이서 개발">
+                </div>
+                <div class="project-details">
+                    <h3>고속 주행 자율 제어 라인트레이서 개발</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">C/C++</span>
+                        <span class="tech-tag">MCU Control</span>
+                        <span class="tech-tag">PID Control</span>
+                    </div>
+                    <p>적외선 센서 어레이를 활용하여 경로를 인식하고, 가감속 알고리즘을 최적화하여 대회 최고 기록을 달성한 프로젝트입니다.</p>
+                    <ul>
+                        <li>PID 제어 알고리즘을 통한 곡선 구간 안정성 확보</li>
+                        <li>모터 드라이버 및 센서 인터페이스 하드웨어 최적화</li>
+                        <li>경진대회 대상(Grand Prize) 수상</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 프로젝트 2: AI 센서 동아리 -->
+            <div class="project-item">
+                <div class="project-image">
+                    <!-- 이미지가 없다면 placeholder 사용 가능 -->
+                    <img src="https://placehold.co/600x400?text=AI+Sensor+System" alt="어린이 보호구역 AI 센서">
+                </div>
+                <div class="project-details">
+                    <h3>어린이 보호구역 보행자 안전 보조 AI 센서</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">AI Convergence</span>
+                        <span class="tech-tag">Object Detection</span>
+                        <span class="tech-tag">Embedded System</span>
+                    </div>
+                    <p>학부 동아리 활동을 통해 어린이 보호구역 내 사각지대 위험 요소를 실시간으로 감지하고 경고하는 시스템을 설계했습니다.</p>
+                    <ul>
+                        <li>딥러닝 기반 보행자 및 차량 객체 인식 모듈 구현</li>
+                        <li>임베디드 보드 내 알고리즘 경량화 및 실시간성 검증</li>
+                        <li>센서 데이터 융합을 통한 오탐지율 개선 연구</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2026 Shin Hee-seong. All rights reserved.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
